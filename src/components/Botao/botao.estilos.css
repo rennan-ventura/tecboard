@@ -1,0 +1,10 @@
+.botao{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+}
+
+.botao:hover{
+    opacity: 0.8;
+    cursor: pointer;
+}
